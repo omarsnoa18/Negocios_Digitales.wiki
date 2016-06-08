@@ -7,6 +7,7 @@ Establecer y dar seguimiento a todas las fases de desarrollo de un proyecto así
 
 Las actividades a realizar son: 
 Inicio.
+
 Planeacion.
 Analisis y Diseño. 
 Construccion.
