@@ -11,6 +11,7 @@ Inicio.
 
 
 Planeacion.
+
 Analisis y Diseño. 
 Construccion.
 Verificacion.
