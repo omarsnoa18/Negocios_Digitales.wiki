@@ -6,7 +6,9 @@ Propósito del proceso
 Establecer y dar seguimiento a todas las fases de desarrollo de un proyecto así como la integración de las actividades y roles involucrados.
 
 Las actividades a realizar son: 
+
 Inicio.
+
 
 Planeacion.
 Analisis y Diseño. 
