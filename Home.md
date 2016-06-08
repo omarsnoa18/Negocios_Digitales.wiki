@@ -18,6 +18,9 @@ Construccion.
 Verificacion.
 
 Implementacion.
+
 Cierre.
+
 Seguimiento.
+
 Verificacion y Validacion. 
