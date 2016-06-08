@@ -7,15 +7,17 @@ Establecer y dar seguimiento a todas las fases de desarrollo de un proyecto así
 
 Las actividades a realizar son: 
 
-Inicio.
-
+Inicion.
 
 Planeacion.
 
-Analisis y Diseño. 
+Analisis y Diseño.
+
 Construccion.
+
 Verificacion.
+
 Implementacion.
-Cierra.
+Cierre.
 Seguimiento.
 Verificacion y Validacion. 
