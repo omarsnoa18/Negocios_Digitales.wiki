@@ -1,11 +1,17 @@
 Welcome to the Negocios_Digitales wiki!
 
-Primera pagina para las lecciones aprendidas en ND,
+Proceso de desarrollo de proyectos
 
-Editando Código : 
+Propósito del proceso
+Establecer y dar seguimiento a todas las fases de desarrollo de un proyecto así como la integración de las actividades y roles involucrados.
 
-             SELECT TRAMITES.SOB_FOLIO_CAPTURA                          FOLIOCAPTURA,  
-                                  tramites.fff                            EXPEDIENTE,  
-                        case WHEN cat_secciones_lie.SEL_ID_SECCION=1 then 
-                       (SELECT SOB_NOM_RAZON_SOCIAL FROM  OP_SUJETOS_OBLIGADOS)
-                                              
+Las actividades a realizar son: 
+Inicio.
+Planeacion.
+Analisis y Diseño. 
+Construccion.
+Verificacion.
+Implementacion.
+Cierra.
+Seguimiento.
+Verificacion y Validacion. 
